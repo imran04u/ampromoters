@@ -1,0 +1,83 @@
+/*=================================
+Laptop (up to 1199px)
+=================================*/
+@media (max-width: 1199.98px) {
+  .hero-title {
+    font-size: 2.4rem;
+  }
+}
+
+/*=================================
+Tablet (up to 991px)
+=================================*/
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 3.5rem 0;
+    text-align: center;
+  }
+
+  .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .navbar-nav {
+    text-align: center;
+    padding-top: 1rem;
+  }
+}
+
+/*=================================
+Mobile (up to 767px)
+=================================*/
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .hero-actions .btn {
+    display: block;
+    width: 100%;
+    margin: 0 0 0.75rem 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .gallery-item img,
+  .video-item img {
+    height: 160px;
+  }
+
+  .video-play {
+    font-size: 2rem;
+  }
+
+  .lightbox-close {
+    top: 1rem;
+    right: 1rem;
+  }
+}
+
+/*=================================
+Small Mobile (up to 480px)
+=================================*/
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 2.5rem 0;
+  }
+
+  .distance-card {
+    padding: 1.25rem 0.75rem;
+  }
+
+  .plot-legend,
+  .landmark-card {
+    padding: 1.25rem;
+  }
+}
