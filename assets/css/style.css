@@ -130,8 +130,8 @@ Quick Distance Section
 
 .distance-place {
   font-size: 22px;
-    font-weight: 700;
-  color:  var(--brand-red);
+  font-weight: 700;
+  color: var(--brand-red);
   margin-bottom: 0;
 }
 
@@ -403,8 +403,13 @@ Lightbox
   background: rgba(255, 255, 255, 0.3);
 }
 
-.lightbox-prev { left: 1.5rem; }
-.lightbox-next { right: 1.5rem; }
+.lightbox-prev {
+  left: 1.5rem;
+}
+
+.lightbox-next {
+  right: 1.5rem;
+}
 
 .lightbox-overlay:not(.lightbox-gallery-active) .lightbox-nav {
   display: none;
@@ -457,8 +462,29 @@ Contact Section
   padding: 2rem;
 }
 
-.contact-form .form-label {
+.contact-form .form-group {
+  margin-bottom: 15px;
+}
+
+.contact-form .form-group label {
   font-weight: 600;
+  display: block;
+  margin-bottom: 6px
+}
+
+.contact-form .form-group input,
+.contact-form .form-group textarea {
+  font-weight: 600;
+  border: 1px solid #ccc;
+  width: 100%;
+  min-height: 45px;
+  display: block;
+  border-radius: 6px;
+  padding: 5px 12px;
+}
+
+.contact-form .form-group textarea {
+  height: 90px;
 }
 
 .contact-form .btn {

@@ -682,45 +682,29 @@
         <div class="container">
           <h2 class="section-title">Contact Us</h2>
           <div class="row justify-content-center">
-            <div class="col-lg-7">
-              <form class="contact-form">
-                <div class="mb-3">
-                  <label for="contactName" class="form-label">Name</label>
-                  <input
-                    type="text"
-                    class="form-control"
-                    id="contactName"
-                    placeholder="Enter your name" />
+            <div class="col-lg-8">
+              <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                 <input
+                  type="hidden"
+                  name="access_key"
+                  value="dc2044a4-6181-4af8-9748-54a9e53bd56a" />
+                <div class="form-group">
+                  <label for="">Full Name</label>
+                  <input type="text" name="name" required />
                 </div>
-                <div class="mb-3">
-                  <label for="contactPhone" class="form-label"
-                    >Phone Number</label
-                  >
-                  <input
-                    type="tel"
-                    class="form-control"
-                    id="contactPhone"
-                    placeholder="Enter your phone number" />
+                <div class="form-group">
+                  <label for="">Contact Number</label>
+                  <input type="number" name="mobile" required />
                 </div>
-                <div class="mb-3">
-                  <label for="contactEmail" class="form-label">Email</label>
-                  <input
-                    type="email"
-                    class="form-control"
-                    id="contactEmail"
-                    placeholder="Enter your email" />
+                <div class="form-group">
+                  <label for="">WhatsApp Number</label>
+                  <input type="number" name="whatsapp" />
                 </div>
-                <div class="mb-3">
-                  <label for="contactMessage" class="form-label">Message</label>
-                  <textarea
-                    class="form-control"
-                    id="contactMessage"
-                    rows="4"
-                    placeholder="Write your message"></textarea>
+                <div class="form-group">
+                  <label for="">Message</label>
+                  <textarea name="message" required></textarea>
                 </div>
-                <button type="submit" class="btn btn-primary w-100">
-                  Submit
-                </button>
+                <button type="submit" class="btn btn-primary btn-lg">Submit</button>
               </form>
             </div>
           </div>
