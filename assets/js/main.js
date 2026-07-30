@@ -61,8 +61,31 @@ $(document).ready(function () {
 
   $('.contact-form').on('submit', function (e) {
     e.preventDefault();
-    alert('Thank you! This is a static demo form — connect it to your backend or a form service to receive submissions.');
-    this.reset();
+    var form = this;
+    var $form = $(form);
+    var $submitButton = $form.find('button[type="submit"]');
+    var $status = $('#formStatus');
+
+    $submitButton.prop('disabled', true).text('Sending...');
+    $status.removeClass('is-success is-error').text('');
+
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form)
+    })
+      .then(function (response) { return response.json(); })
+      .then(function (data) {
+        if (!data.success) throw new Error(data.message || 'Unable to send your message.');
+        $status.addClass('is-success').text('Thank you! Your message has been sent successfully.');
+        form.reset();
+      })
+      .catch(function () {
+        $status.addClass('is-error').text('Sorry, we could not send your message. Please try again or contact us by WhatsApp.');
+      })
+      .finally(function () {
+        $submitButton.prop('disabled', false).text('Submit');
+      });
+    return;
   });
 
   $('#lightboxClose').on('click', closeLightbox);

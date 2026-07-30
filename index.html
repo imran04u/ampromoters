@@ -683,11 +683,16 @@
           <h2 class="section-title">Contact Us</h2>
           <div class="row justify-content-center">
             <div class="col-lg-8">
-              <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-                 <input
+              <form
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                class="contact-form">
+                <input
                   type="hidden"
                   name="access_key"
                   value="dc2044a4-6181-4af8-9748-54a9e53bd56a" />
+                <input type="hidden" name="subject" value="AM Promoters" />
+                <input type="hidden" name="from_name" value="My Website" />
                 <div class="form-group">
                   <label for="">Full Name</label>
                   <input type="text" name="name" required />
@@ -704,13 +709,25 @@
                   <label for="">Message</label>
                   <textarea name="message" required></textarea>
                 </div>
-                <button type="submit" class="btn btn-primary btn-lg">Submit</button>
+                <button type="submit" class="btn btn-primary btn-lg">
+                  Submit
+                </button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
               </form>
             </div>
           </div>
         </div>
       </section>
     </main>
+
+    <a
+      href="https://wa.me/918113013108"
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener"
+      aria-label="Chat with us on WhatsApp">
+      <i class="bi bi-whatsapp"></i>
+    </a>
 
     <!-- Footer -->
     <footer class="footer-area">

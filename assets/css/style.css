@@ -415,6 +415,30 @@ Lightbox
   display: none;
 }
 
+.whatsapp-float {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1040;
+  display: grid;
+  place-items: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 0.35rem 1rem rgba(0, 0, 0, 0.25);
+  font-size: 2rem;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.whatsapp-float:hover,
+.whatsapp-float:focus {
+  background: #1ebe5b;
+  color: #fff;
+  transform: scale(1.08);
+}
+
 .lightbox-overlay-white {
   background: rgba(255, 255, 255, 0.97);
 }
@@ -489,6 +513,28 @@ Contact Section
 
 .contact-form .btn {
   margin-top: 0.5rem;
+}
+
+.form-status {
+  display: none;
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+}
+
+.form-status.is-success,
+.form-status.is-error {
+  display: block;
+}
+
+.form-status.is-success {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+
+.form-status.is-error {
+  background: #f8d7da;
+  color: #842029;
 }
 
 /*=================================
